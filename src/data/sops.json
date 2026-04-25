@@ -1,0 +1,27 @@
+{
+  "ticket_analysis": {
+    "steps": [
+      "Categorize ticket by service type (Voice, Email, Video, etc.)",
+      "Assess priority based on impact and urgency",
+      "Identify affected systems and users",
+      "Determine if escalation is required"
+    ],
+    "response_time": "Within 15 minutes for high priority tickets"
+  },
+  "incident_summarization": {
+    "format": "Include what happened, when, impact, and current status",
+    "length": "Concise, maximum 200 words",
+    "audience": "Technical and non-technical stakeholders"
+  },
+  "knowledge_retrieval": {
+    "sources": ["Internal KB", "Vendor documentation", "Past incidents"],
+    "relevance_threshold": "85% match required",
+    "max_results": 5
+  },
+  "response_drafting": {
+    "tone": "Professional, empathetic, solution-oriented",
+    "structure": "Acknowledge issue, provide solution/update, offer next steps",
+    "alignment_check": "Verify 95% alignment with SOPs",
+    "approval_required": "For high-impact responses"
+  }
+}

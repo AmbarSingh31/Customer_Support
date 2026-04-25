@@ -1,0 +1,23 @@
+[
+  {
+    "id": "TICKET-001",
+    "subject": "VoIP Call Quality Issues",
+    "description": "Users reporting poor call quality and dropped calls during peak hours. Affected services: VoIP lines in New York office.",
+    "priority": "High",
+    "category": "Voice Services"
+  },
+  {
+    "id": "TICKET-002",
+    "subject": "Email Delivery Delays",
+    "description": "Customers experiencing significant delays in email delivery. Some emails not arriving for up to 24 hours.",
+    "priority": "Medium",
+    "category": "Email Services"
+  },
+  {
+    "id": "TICKET-003",
+    "subject": "Video Conferencing Freezes",
+    "description": "Video calls freezing intermittently during meetings. Bandwidth issues suspected.",
+    "priority": "High",
+    "category": "Video Services"
+  }
+]

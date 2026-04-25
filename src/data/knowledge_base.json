@@ -1,0 +1,26 @@
+[
+  {
+    "id": "KB-001",
+    "title": "VoIP Quality Troubleshooting",
+    "content": "For VoIP call quality issues: 1) Check network bandwidth (minimum 100kbps per call). 2) Verify codec settings. 3) Test jitter and latency (<150ms). 4) Ensure QoS is configured.",
+    "tags": ["VoIP", "Quality", "Troubleshooting"]
+  },
+  {
+    "id": "KB-002",
+    "title": "Email Delivery Issues",
+    "content": "Email delays often caused by: 1) Spam filters. 2) DNS issues. 3) Mailbox quotas. 4) Server overload. Check logs and run diagnostics.",
+    "tags": ["Email", "Delivery", "Issues"]
+  },
+  {
+    "id": "KB-003",
+    "title": "Video Conferencing Bandwidth",
+    "content": "Video calls require: 1) Minimum 1Mbps upload/download. 2) Stable connection. 3) No background downloads. 4) Use wired connection when possible.",
+    "tags": ["Video", "Bandwidth", "Conferencing"]
+  },
+  {
+    "id": "KB-004",
+    "title": "Incident Response Protocol",
+    "content": "For incidents: 1) Acknowledge within 15 min. 2) Assess impact. 3) Communicate status updates. 4) Resolve and document. 5) Post-mortem analysis.",
+    "tags": ["Incident", "Response", "Protocol"]
+  }
+]
